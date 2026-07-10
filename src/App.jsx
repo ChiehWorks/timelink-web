@@ -65,9 +65,9 @@ export default function App() {
               <a href="#features" className="text-slate-600 hover:text-[#06C755] font-medium transition-colors">特色功能</a>
               <a href="#how-it-works" className="text-slate-600 hover:text-[#06C755] font-medium transition-colors">如何使用</a>
               <a href="#pricing" className="text-slate-600 hover:text-[#06C755] font-medium transition-colors">收費方案</a>
-              <button className="bg-[#06C755] text-white px-5 py-2 rounded-full font-bold hover:bg-[#05a044] transition-colors shadow-lg shadow-[#06C755]/30">
+              <a href="https://line.me/R/ti/p/@061lkzvq" target="_blank" rel="noopener noreferrer" className="bg-[#06C755] text-white px-5 py-2 rounded-full font-bold hover:bg-[#05a044] transition-colors shadow-lg shadow-[#06C755]/30">
                 立即加入 LINE
-              </button>
+              </a>
             </div>
 
             <div className="md:hidden flex items-center">
@@ -84,9 +84,9 @@ export default function App() {
             <a href="#features" className="block px-3 py-2 text-slate-600 font-medium">特色功能</a>
             <a href="#how-it-works" className="block px-3 py-2 text-slate-600 font-medium">如何使用</a>
             <a href="#pricing" className="block px-3 py-2 text-slate-600 font-medium">收費方案</a>
-            <button className="w-full mt-2 bg-[#06C755] text-white px-5 py-2 rounded-lg font-bold">
+            <a href="https://line.me/R/ti/p/@061lkzvq" target="_blank" rel="noopener noreferrer" className="block text-center w-full mt-2 bg-[#06C755] text-white px-5 py-2 rounded-lg font-bold">
               立即加入 LINE
-            </button>
+            </a>
           </div>
         )}
       </nav>
@@ -110,12 +110,12 @@ export default function App() {
             告別忘東忘西！免下載繁雜的 App，直接在 LINE 裡設定單次、每日或上班日提醒。時刻通為你準時推播，重要事項絕不漏接。
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-            <button className="bg-[#06C755] text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-[#05a044] transition-all transform hover:-translate-y-1 shadow-xl shadow-[#06C755]/30 flex items-center justify-center gap-2">
+            <a href="https://line.me/R/ti/p/@061lkzvq" target="_blank" rel="noopener noreferrer" className="bg-[#06C755] text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-[#05a044] transition-all transform hover:-translate-y-1 shadow-xl shadow-[#06C755]/30 flex items-center justify-center gap-2">
               免費加入體驗 <ChevronRight size={20} />
-            </button>
-            <button className="bg-white text-slate-700 border border-slate-200 px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-50 transition-colors flex items-center justify-center">
+            </a>
+            <a href="#pricing" className="bg-white text-slate-700 border border-slate-200 px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-50 transition-colors flex items-center justify-center">
               查看收費方案
-            </button>
+            </a>
           </div>
         </div>
 
