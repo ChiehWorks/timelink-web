@@ -187,9 +187,9 @@ export default function App() {
               <div className="w-12 h-12 bg-[#06C755]/10 rounded-xl flex items-center justify-center text-[#06C755] mb-6">
                 <Coins size={24} />
               </div>
-              <h3 className="text-xl font-bold text-slate-900 mb-3">彈性的額度機制</h3>
+              <h3 className="text-xl font-bold text-slate-900 mb-3">透明的點數機制</h3>
               <p className="text-slate-600 leading-relaxed">
-                用多少算多少！系統嚴格把關，每次成功發送才扣除 1 次服務額度。可用次數不足時將自動暫停並通知，絕不超收費用。
+                用多少算多少！系統嚴格把關，每次成功發送才扣除 1 點。餘額不足時將自動暫停並通知，絕不超收費用。
               </p>
             </div>
           </div>
@@ -244,10 +244,10 @@ export default function App() {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">彈性服務方案，靈活擴充</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">超值點數方案，隨點隨用</h2>
             <p className="text-slate-400 max-w-2xl mx-auto">
-              無月費綁約，購買專屬服務額度，用完再擴充即可（每發送 1 則成功訊息扣除 1 次額度）。<br/>
-              <span className="text-[#06C755] font-bold mt-2 inline-block">✨ 慶祝上線！新戶首購享有專屬加碼額度 ✨</span>
+              1 點 = 1 則成功發送的提醒訊息。無月費綁約，點數用完再買即可。<br/>
+              <span className="text-[#06C755] font-bold mt-2 inline-block">✨ 慶祝上線！新戶首購享有專屬加碼贈點 ✨</span>
             </p>
           </div>
 
@@ -275,19 +275,19 @@ export default function App() {
 
                 <div className="bg-slate-900/50 rounded-xl p-4 mb-8 flex-1 border border-slate-700/50">
                   <div className="flex justify-between items-center mb-2">
-                    <span className="text-slate-300">基本額度</span>
-                    <span className="font-bold">{plan.points} 則</span>
+                    <span className="text-slate-300">基本點數</span>
+                    <span className="font-bold">{plan.points} 點</span>
                   </div>
                   {plan.bonus && (
                     <div className="flex justify-between items-center mb-2 text-[#06C755]">
                       <span className="text-sm font-bold flex items-center gap-1">✨ 新戶加碼</span>
-                      <span className="font-bold">+{plan.bonus} 則</span>
+                      <span className="font-bold">+{plan.bonus} 點</span>
                     </div>
                   )}
                   <div className="h-px bg-slate-700 my-3"></div>
                   <div className="flex justify-between items-center">
-                    <span className="text-white font-bold">總服務額度</span>
-                    <span className="text-2xl font-black text-white">{plan.totalPoints} <span className="text-sm font-normal text-slate-400">則</span></span>
+                    <span className="text-white font-bold">總共獲得</span>
+                    <span className="text-2xl font-black text-white">{plan.totalPoints} <span className="text-sm font-normal text-slate-400">點</span></span>
                   </div>
                 </div>
 
