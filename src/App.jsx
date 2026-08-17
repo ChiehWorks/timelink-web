@@ -41,8 +41,8 @@ export default function App() {
       title: "重度超值包",
       price: "499",
       points: "500",
-      bonus: null,
-      totalPoints: "500",
+      bonus: "100",
+      totalPoints: "600",
       description: "重度使用者專屬，大量排程不斷線。",
       isPopular: false,
       color: "bg-yellow-500"
@@ -52,6 +52,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans text-slate-800 selection:bg-[#06C755] selection:text-white">
       {/* 導覽列 */}
+      {}
       <nav className="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-100 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
@@ -79,6 +80,7 @@ export default function App() {
         </div>
 
         {/* 手機版選單 */}
+        {}
         {isMenuOpen && (
           <div className="md:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-lg">
             <a href="#features" className="block px-3 py-2 text-slate-600 font-medium">特色功能</a>
@@ -92,6 +94,7 @@ export default function App() {
       </nav>
 
       {/* 首圖區 (Hero Section) */}
+      {}
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
         <div className="flex-1 space-y-8 text-center md:text-left">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#06C755]/10 text-[#06C755] text-sm font-semibold mb-4">
@@ -104,10 +107,10 @@ export default function App() {
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-slate-900">
             <span className="block text-2xl md:text-3xl text-slate-500 font-bold mb-3 tracking-wide">重要的事，準時提醒</span>
             你的專屬 LINE <br/>
-            <span className="text-[#06C755]">智能提醒小管家</span>
+            <span className="text-[#06C755]">智慧提醒管家</span>
           </h1>
           <p className="text-lg text-slate-600 md:pr-12 leading-relaxed">
-            告別忘東忘西！免下載繁雜的 App，直接在 LINE 裡設定單次、每日或上班日提醒。時刻通為你準時推播，重要事項絕不漏接。
+            告別忘東忘西！免下載 App，直接在 LINE 裡設定單次、每天、每週、每月、上班日，及月底最後一天提醒。時刻通為你準時推播，重要事項絕不漏接。
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
             <a href="https://line.me/R/ti/p/@061lkzvq" target="_blank" rel="noopener noreferrer" className="bg-[#06C755] text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-[#05a044] transition-all transform hover:-translate-y-1 shadow-xl shadow-[#06C755]/30 flex items-center justify-center gap-2">
@@ -120,6 +123,7 @@ export default function App() {
         </div>
 
         {/* 模擬 LIFF 畫面 */}
+        {}
         <div className="flex-1 w-full max-w-md relative">
           <div className="absolute inset-0 bg-gradient-to-tr from-[#06C755]/20 to-teal-400/20 rounded-3xl blur-3xl transform rotate-6"></div>
           <div className="relative bg-white border-[8px] border-slate-900 rounded-[2.5rem] shadow-2xl overflow-hidden aspect-[9/19]">
@@ -136,7 +140,7 @@ export default function App() {
                 <div>
                   <label className="text-xs font-bold text-slate-500 mb-1 block">重複週期</label>
                   <div className="w-full bg-slate-50 border border-slate-200 rounded-lg p-3 text-slate-800 font-medium flex justify-between">
-                    上班日 (週一至週五) <ChevronRight size={16} className="text-slate-400"/>
+                    上班日 (見紅就休) <ChevronRight size={16} className="text-slate-400"/>
                   </div>
                 </div>
                 <div>
@@ -179,7 +183,7 @@ export default function App() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 mb-3">靈活的週期設定</h3>
               <p className="text-slate-600 leading-relaxed">
-                支援單次指定日期、每天重複，甚至貼心內建「上班日(週一至週五)」與「每月底」模式，滿足各種排程需求。
+                支援單次指定日期、每天重複，甚至貼心內建「上班日(見紅就休)」與「每月底」模式，滿足各種排程需求。
               </p>
             </div>
 
@@ -197,6 +201,7 @@ export default function App() {
       </section>
 
       {/* 如何使用 (How it Works) */}
+      {}
       <section id="how-it-works" className="py-20 bg-slate-50 border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -220,7 +225,7 @@ export default function App() {
               <div className="w-24 h-24 bg-white rounded-full border-4 border-slate-50 flex items-center justify-center shadow-lg mb-6 text-[#06C755]">
                 <Clock size={40} />
               </div>
-              <h3 className="text-xl font-bold text-slate-900 mb-2">2. 打開圖文選單設定</h3>
+              <h3 className="text-xl font-bold text-slate-900 mb-2">2. 打開選單設定</h3>
               <p className="text-slate-600">點擊聊天室下方的「建立任務」，在彈出的介面中設定提醒時間與內容。</p>
             </div>
 
@@ -236,6 +241,7 @@ export default function App() {
       </section>
 
       {/* 收費方案 (Pricing) */}
+      {}
       <section id="pricing" className="py-24 bg-slate-900 text-white relative overflow-hidden">
         {/* 背景裝飾 */}
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-full flex justify-center opacity-10 pointer-events-none">
@@ -290,10 +296,6 @@ export default function App() {
                     <span className="text-2xl font-black text-white">{plan.totalPoints} <span className="text-sm font-normal text-slate-400">點</span></span>
                   </div>
                 </div>
-
-                <button className={`w-full py-4 rounded-xl font-bold text-lg transition-colors ${plan.isPopular ? 'bg-[#06C755] hover:bg-[#05a044] text-white' : 'bg-slate-700 hover:bg-slate-600 text-white'}`}>
-                  選擇此方案
-                </button>
               </div>
             ))}
           </div>
@@ -301,6 +303,7 @@ export default function App() {
       </section>
 
       {/* 腳註 (Footer) */}
+      {}
       <footer className="bg-white border-t border-slate-200 py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
@@ -319,10 +322,6 @@ export default function App() {
             {/* 聯絡我們區 */}
             <div className="flex flex-col items-center md:items-end text-slate-600 space-y-3">
               <h4 className="font-bold text-slate-900 mb-1">聯絡我們</h4>
-              <a href="tel:0955606185" className="flex items-center gap-2 hover:text-[#06C755] transition-colors">
-                <Phone size={18} />
-                <span className="font-medium">0955606185</span>
-              </a>
               <a href="mailto:chiehworks@gmail.com" className="flex items-center gap-2 hover:text-[#06C755] transition-colors">
                 <Mail size={18} />
                 <span className="font-medium">chiehworks@gmail.com</span>
